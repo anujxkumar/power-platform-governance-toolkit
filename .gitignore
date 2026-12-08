@@ -1,0 +1,8 @@
+Output/
+Out/
+*.csv
+*.log
+snapshot.json
+*.pfx
+*.cer
+.env

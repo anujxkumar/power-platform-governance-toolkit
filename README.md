@@ -31,7 +31,7 @@
 | [`admin-scripts/Export-EnvironmentUsers.ps1`](admin-scripts/Export-EnvironmentUsers.ps1) | Exports users and roles per environment for access reviews | [Section 6](#6-admin-scripts) |
 | [`admin-scripts/Set-BackupRetention.ps1`](admin-scripts/Set-BackupRetention.ps1) | Sets Dataverse backup retention to 28 days | [Section 6](#6-admin-scripts) |
 
-Companion repos: [power-platform-management-app](https://github.com/kumarxanuj/power-platform-management-app) (WPF admin GUI on the same data) · [power-automate-http-connector-dlp-scan](https://github.com/kumarxanuj/power-automate-http-connector-dlp-scan) (HTTP action discovery before DLP changes).
+Companion repos: [power-platform-management-app](https://github.com/anujxkumar/power-platform-management-app) (WPF admin GUI on the same data) · [power-automate-http-connector-dlp-scan](https://github.com/anujxkumar/power-automate-http-connector-dlp-scan) (HTTP action discovery before DLP changes).
 
 ---
 

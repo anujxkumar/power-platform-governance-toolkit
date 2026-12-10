@@ -3,6 +3,13 @@
 > **Use this when:** an organisation needs inventory, DLP impact checks, orphaned/inactive resources, HTTP endpoint discovery and a governance dashboard for Power Platform, but doesn't want to deploy and maintain the CoE Starter Kit (or a Statement of Work still lists it and you need a supported alternative).
 > **Platforms:** Power Platform admin APIs, Power Platform API (Inventory / Resource Graph), Power Automate admin API, Dataverse Web API, Microsoft Graph · Windows PowerShell 5.1 / PowerShell 7 · **Effort:** ~1 h setup, 10–30 min per run · **Risk:** Low (everything is read-only)
 
+> [!NOTE]
+> **In plain words:** Admins need to know which apps and flows exist, who owns them, which are abandoned and what a new rule would break. Microsoft's usual answer, the CoE Starter Kit, is big and needs constant upkeep. This toolkit answers the same questions with read-only reports and a dashboard.
+>
+> **Who it helps:** Power Platform admins who want governance without the Starter Kit.  
+> **What you end up with:** Inventory, ownership, inactivity and DLP-impact reports whenever you need them.  
+> **Real-world size:** About an hour to set up, then 10–30 minutes per run. Read-only.
+
 **At a glance**
 
 ```mermaid

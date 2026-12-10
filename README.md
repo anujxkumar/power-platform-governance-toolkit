@@ -3,6 +3,18 @@
 > **Use this when:** an organisation needs inventory, DLP impact checks, orphaned/inactive resources, HTTP endpoint discovery and a governance dashboard for Power Platform, but doesn't want to deploy and maintain the CoE Starter Kit (or a Statement of Work still lists it and you need a supported alternative).
 > **Platforms:** Power Platform admin APIs, Power Platform API (Inventory / Resource Graph), Power Automate admin API, Dataverse Web API, Microsoft Graph · Windows PowerShell 5.1 / PowerShell 7 · **Effort:** ~1 h setup, 10–30 min per run · **Risk:** Low (everything is read-only)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Tenant inventory:<br/>apps, flows, envs"] --> B["DLP impact check"]
+  A --> C["Orphaned and<br/>inactive resources"]
+  A --> D["HTTP endpoint<br/>report"]
+  B --> E["Governance actions"]
+  C --> E
+  D --> E
+```
+
 ## Contents
 - [Repository files](#repository-files)
 - [1. Overview & scope](#1-overview--scope)

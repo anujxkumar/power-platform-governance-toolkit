@@ -267,6 +267,14 @@ Nothing to roll back: the tool only reads. When it's retired, delete the app reg
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Inventory all Power Apps and Power Automate flows in a tenant**: Inventory scripts.
+- **Find orphaned apps and flows when owners leave**: Orphan detection.
+- **Power Platform governance without the CoE Starter Kit**: Lightweight toolkit.
+
 ## References
 **Power Platform governance**
 - [Microsoft Power Platform CoE Starter Kit](https://learn.microsoft.com/power-platform/guidance/coe/starter-kit)
